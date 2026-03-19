@@ -38,8 +38,8 @@ Below you'll find the approximate calendar for Spring 2026 and videos of the lec
 | Apr   | 2    | Large Language Models part 1 |  |  |  |
 | Apr   | 7    | Large Language Models part 2 + Intro to Agentic AI part 1 |  |  |Paper Forum II Papers Assignment  |
 | Apr   | 9    | Intro to Agentic AI part 2 |  |  | **HW4 due!** |
-| Apr   | 14   | Crash Course: Autonomous Materials Science w/ Self-Driving Labs + Foundation Interatomic Potentials (CHGNet, MACE) | CHGNet paper ([paper](https://doi.org/10.1038/s42256-023-00716-3))<br>Evolution of ML potentials ([paper](https://doi.org/10.48550/arxiv.2502.07335))<br>Fine-tuning foundation potentials ([paper](https://doi.org/10.48550/arxiv.2502.15582))<br>Universal potentials for phonons ([paper](https://doi.org/10.48550/arxiv.2412.16551)) | Foundation Interatomic Potentials notebook |  |
-| Apr   | 16   | Case Study TBD + **Paper Forum II** |  |  |  |
+| Apr   | 14   | Crash Course: Autonomous Materials Science w/ Self-Driving Labs |  |  |  |
+| Apr   | 16   | Foundation Interatomic Potentials (CHGNet, MACE) + **Paper Forum II** | CHGNet paper ([paper](https://doi.org/10.1038/s42256-023-00716-3))<br>Evolution of ML potentials ([paper](https://doi.org/10.48550/arxiv.2502.07335))<br>Fine-tuning foundation potentials ([paper](https://doi.org/10.48550/arxiv.2502.15582))<br>Universal potentials for phonons ([paper](https://doi.org/10.48550/arxiv.2412.16551)) | Foundation Interatomic Potentials notebook |  |
 | Apr   | 21   | **Final project presentation** |  |  |  |
 
 I can recommend the book *Introduction to Statistical Learning* found here: [https://www.statlearning.com/](https://www.statlearning.com/)
