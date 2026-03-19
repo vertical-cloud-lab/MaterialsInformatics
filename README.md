@@ -34,12 +34,12 @@ Below you'll find the approximate calendar for Spring 2026 and videos of the lec
 | Mar   | 19   | No CLASS, TMS Meeting |  | | **HW 3 due!** |
 | Mar   | 24   | Bayesian Inference | Intro to Bayesian / Gaussian processes visual explainer ([blog](https://distill.pub/2019/visual-exploration-gaussian-processes/)) | Naive Bayes notebook | HW4 out  |
 | Mar   | 26   | Gaussian Processes | Gaussian processes visual explainer ([blog](https://distill.pub/2019/visual-exploration-gaussian-processes/)) |  | | Final Project Group Sign Up due |
-| Mar   | 31   | Bayesian Optimization in-class coding + case study |  |    |
+| Mar   | 31   | Bayesian Optimization in-class coding + Uncertainty Quantification & Active Learning | UQ benchmark paper ([paper](https://doi.org/10.1063/5.0133528))<br>Ensemble UQ for GNN potentials ([paper](https://doi.org/10.48550/arxiv.2305.16325))<br>Trust in ML predictions ([paper](https://doi.org/10.1088/2632-2153/accace))<br>Multi-fidelity BO best practices ([paper](https://doi.org/10.48550/arxiv.2410.00544)) | Active Learning & UQ notebook |    |
 | Apr   | 2    | Large Language Models part 1 |  |  |  |
 | Apr   | 7    | Large Language Models part 2 + Intro to Agentic AI part 1 |  |  |Paper Forum II Papers Assignment  |
 | Apr   | 9    | Intro to Agentic AI part 2 |  |  | **HW4 due!** |
 | Apr   | 14   | Crash Course: Autonomous Materials Science w/ Self-Driving Labs |  |  |  |
-| Apr   | 16   | Case Study TBD + **Paper Forum II** |  |  |  |
+| Apr   | 16   | Foundation Interatomic Potentials (CHGNet, MACE) + **Paper Forum II** | CHGNet paper ([paper](https://doi.org/10.1038/s42256-023-00716-3))<br>Evolution of ML potentials ([paper](https://doi.org/10.48550/arxiv.2502.07335))<br>Fine-tuning foundation potentials ([paper](https://doi.org/10.48550/arxiv.2502.15582))<br>Universal potentials for phonons ([paper](https://doi.org/10.48550/arxiv.2412.16551)) | Foundation Interatomic Potentials notebook |  |
 | Apr   | 21   | **Final project presentation** |  |  |  |
 
 I can recommend the book *Introduction to Statistical Learning* found here: [https://www.statlearning.com/](https://www.statlearning.com/)
